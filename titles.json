@@ -1,0 +1,212 @@
+[
+  {
+    "title": "Наруто: первый сезон",
+    "year": 2002,
+    "rating": 10,
+    "group": "Наруто",
+    "url": "https://t.me/yaryksheptykyta/3",
+    "cover": "/covers/naruto-s1.webp"
+  },
+  {
+    "title": "Наруто: Шиппуден",
+    "year": 2007,
+    "rating": 10,
+    "group": "Наруто",
+    "url": "https://t.me/yaryksheptykyta/183",
+    "cover": "/covers/naruto-shippuden.webp"
+  },
+  {
+    "title": "Наруто: фильм первый",
+    "year": 2004,
+    "rating": 8,
+    "group": "Наруто",
+    "url": "https://t.me/yaryksheptykyta/125",
+    "cover": "/covers/naruto-film-1.webp"
+  },
+  {
+    "title": "Наруто: фильм второй",
+    "year": 2005,
+    "rating": 7,
+    "group": "Наруто",
+    "url": "https://t.me/yaryksheptykyta/173",
+    "cover": "/covers/naruto-film-2.webp"
+  },
+  {
+    "title": "Наруто: фильм третий",
+    "year": 2006,
+    "rating": 7,
+    "group": "Наруто",
+    "url": "https://t.me/yaryksheptykyta/179?single",
+    "cover": "/covers/naruto-film-3.webp"
+  },
+  {
+    "title": "Наруто: фильм четвёртый",
+    "year": 2007,
+    "rating": 8,
+    "group": "Наруто",
+    "url": "https://t.me/yaryksheptykyta/230",
+    "cover": "/covers/naruto-film-4.webp"
+  },
+  {
+    "title": "Наруто: фильм пятый",
+    "year": 2008,
+    "rating": 7,
+    "group": "Наруто",
+    "url": "https://t.me/yaryksheptykyta/269?single",
+    "cover": "/covers/naruto-film-5.webp"
+  },
+  {
+    "title": "Наруто: фильм шестой",
+    "year": 2009,
+    "rating": 8,
+    "group": "Наруто",
+    "url": "https://t.me/yaryksheptykyta/348?single",
+    "cover": "/covers/naruto-film-6.webp"
+  },
+  {
+    "title": "Наруто: фильм седьмой",
+    "year": 2010,
+    "rating": 8,
+    "group": "Наруто",
+    "url": "https://t.me/yaryksheptykyta/495",
+    "cover": "/covers/naruto-film-7.webp"
+  },
+  {
+    "title": "Наруто: фильм восьмой",
+    "year": 2011,
+    "rating": 8,
+    "group": "Наруто",
+    "url": "https://t.me/yaryksheptykyta/610?single",
+    "cover": "/covers/naruto-film-8.webp"
+  },
+  {
+    "title": "Наруто: фильм девятый",
+    "year": 2012,
+    "rating": 8,
+    "group": "Наруто",
+    "url": "https://t.me/yaryksheptykyta/694?single",
+    "cover": "/covers/naruto-film-9.webp"
+  },
+  {
+    "title": "Наруто: фильм десятый",
+    "year": 2014,
+    "rating": 8,
+    "group": "Наруто",
+    "url": "https://t.me/yaryksheptykyta/876?single",
+    "cover": "/covers/naruto-the-last.webp"
+  },
+  {
+    "title": "Боруто: Наруто — фильм",
+    "year": 2015,
+    "rating": 8,
+    "group": "Наруто",
+    "url": "https://t.me/yaryksheptykyta/905",
+    "cover": "/covers/boruto.webp"
+  },
+  {
+    "title": "Блич",
+    "year": 2004,
+    "rating": null,
+    "status": "в процессе",
+    "group": "Блич",
+    "url": "https://t.me/yaryksheptykyta/917",
+    "cover": "/covers/bleach.webp"
+  },
+  {
+    "title": "Игра престолов: 1 сезон",
+    "year": 2011,
+    "rating": 9,
+    "group": "Игра престолов",
+    "url": "https://t.me/c/4494084610/11",
+    "cover": "/covers/got-1.webp"
+  },
+  {
+    "title": "Игра престолов: 2 сезон",
+    "year": 2012,
+    "rating": 9,
+    "group": "Игра престолов",
+    "url": "https://t.me/c/4494084610/22",
+    "cover": "/covers/got-2.webp"
+  },
+  {
+    "title": "Игра престолов: 3 сезон",
+    "year": 2013,
+    "rating": 9,
+    "group": "Игра престолов",
+    "url": "https://t.me/c/4494084610/48",
+    "cover": "/covers/got-3.webp"
+  },
+  {
+    "title": "Игра престолов: 4 сезон",
+    "year": 2014,
+    "rating": 9,
+    "group": "Игра престолов",
+    "url": "https://t.me/c/4494084610/70",
+    "cover": "/covers/got-4.webp"
+  },
+  {
+    "title": "Игра престолов: 5 сезон",
+    "year": 2015,
+    "rating": null,
+    "status": "в процессе",
+    "group": "Игра престолов",
+    "url": "https://t.me/c/4494084610/88",
+    "cover": "/covers/got-5.webp"
+  },
+  {
+    "title": "Оно",
+    "year": 2017,
+    "rating": 6,
+    "group": "Отдельные фильмы",
+    "url": "https://t.me/c/4494084610/30",
+    "cover": "/covers/it-1.webp"
+  },
+  {
+    "title": "Оно 2",
+    "year": 2019,
+    "rating": 6,
+    "group": "Отдельные фильмы",
+    "url": "https://t.me/c/4494084610/44",
+    "cover": "/covers/it-2.webp"
+  },
+  {
+    "title": "1+1",
+    "year": 2011,
+    "rating": 8,
+    "group": "Отдельные фильмы",
+    "url": "https://t.me/c/4494084610/56",
+    "cover": "/covers/intouchables.webp"
+  },
+  {
+    "title": "Бойцовский клуб",
+    "year": 1999,
+    "rating": 7,
+    "group": "Отдельные фильмы",
+    "url": "https://t.me/c/4494084610/66",
+    "cover": "/covers/fight-club.webp"
+  },
+  {
+    "title": "Интерстеллар",
+    "year": 2014,
+    "rating": 8,
+    "group": "Отдельные фильмы",
+    "url": "https://t.me/c/4494084610/72",
+    "cover": "/covers/interstellar.webp"
+  },
+  {
+    "title": "Ван Хельсинг",
+    "year": 2004,
+    "rating": 7,
+    "group": "Отдельные фильмы",
+    "url": "https://t.me/c/4494084610/78",
+    "cover": "/covers/van-helsing.webp"
+  },
+  {
+    "title": "Астрал",
+    "year": 2011,
+    "rating": 7,
+    "group": "Отдельные фильмы",
+    "url": "https://t.me/c/4494084610/84",
+    "cover": "/covers/astral.webp"
+  }
+]
