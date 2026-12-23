@@ -217,7 +217,8 @@
   "url": "https://t.me/yaryksheptykyta/1241",
   "cover": "/covers/garrypotter-one.webp"
   },
-  "title": "Блич 4: Врата ада",
+  {
+    "title": "Блич 4: Врата ада",
   "year": 2010,
   "rating": 7,
   "group": "Блич",
