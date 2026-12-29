@@ -223,5 +223,21 @@
     "group": "Отдельные фильмы",
     "url": "https://t.me/c/4494084610/92",
     "cover": "/covers/harrypotter.webp"
+  },
+  {
+    "title": "Гарри Поттер и Тайная комната",
+    "year": 2002,
+    "rating": 8,
+    "group": "Отдельные фильмы",
+    "url": "https://t.me/c/4494084610/102",
+    "cover": "/covers/harrypotter2.webp"
+  },
+  {
+    "title": "Гарри Поттер и узник Азкабана",
+    "year": 2004,
+    "rating": 8,
+    "group": "Отдельные фильмы",
+    "url": "https://t.me/c/4494084610/104",
+    "cover": "/covers/harrypotter3.webp"
   }
 ]
